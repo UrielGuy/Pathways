@@ -1,0 +1,16 @@
+{
+  "files.associations": {
+    "*.h": "c",
+    "*.hpp": "cpp",
+    "*.ino": "cpp"
+  },
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "platformio-ide.useBuiltinPIOCore": true,
+  "platformio-ide.autoRebuildAutocompleteIndex": true,
+  "search.exclude": {
+    ".pio/**": true,
+    "ui/node_modules/**": true,
+    "ui/dist/**": true,
+    "data/**": true
+  }
+}

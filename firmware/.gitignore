@@ -1,0 +1,17 @@
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+ui/node_modules/
+ui/dist/
+ui/.vite/
+
+data/index.html
+data/assets/
+
+*.log
+.DS_Store
+Thumbs.db

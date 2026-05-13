@@ -1,0 +1,15 @@
+# Generated output
+servo_out.txt
+
+# Claude Code local settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Common
+.DS_Store
+Thumbs.db
+*.log
